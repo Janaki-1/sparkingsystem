@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartPark | Smart Parking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">🅿 SmartPark</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="#find">Find Parking</a></li>
+        <li><a href="#how">How it Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-btns">
+        <a href="login.html" class="btn login">Login</a>
+        <a href="signup.html" class="btn signup">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Find Parking Made Easy</h1>
+    <p>Locate, reserve and pay for parking spots in real-time. Save time and reduce stress with our smart parking solution.</p>
+    <div class="search-bar">
+      <input type="text" id="locationInput" placeholder="Enter location (e.g., Alappuzha Bus Stand)">
+      <button onclick="searchParking()">Search Parking</button>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" class="how-it-works">
+    <h2>How It Works</h2>
+    <div class="how-container">
+      <div class="how-box">
+        <i>🔍</i>
+        <h3>Search for Parking</h3>
+        <p>Find available parking spots by location with real-time availability updates.</p>
+      </div>
+      <div class="how-box">
+        <i>📅</i>
+        <h3>Book in Advance</h3>
+        <p>Reserve your parking spot ahead of time and get a unique booking ID.</p>
+      </div>
+      <div class="how-box">
+        <i>💳</i>
+        <h3>Easy Payment</h3>
+        <p>Pay securely online through our integrated payment system.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Available Parking -->
+  <section id="find" class="parking-lots">
+    <h2>Available Parking Lots</h2>
+    <div class="lots-container">
+      <div class="lot-card">
+        <h3>Alappuzha Bus Stand Parking</h3>
+        <p>Convenient parking near the main bus terminal.</p>
+        <p>🚗 150 slots | ⏱ 2 min walk</p>
+        <p class="available">✅ 45 Available</p>
+        <button class="book-btn">Book Now</button>
+      </div>
+
+      <div class="lot-card">
+        <h3>City Mall Parking</h3>
+        <p>Multi-level parking with 24/7 security.</p>
+        <p>🚗 300 slots | ⏱ 5 min walk</p>
+        <p class="available">✅ 112 Available</p>
+        <button class="book-btn">Book Now</button>
+      </div>
+
+      <div class="lot-card">
+        <h3>Beach Road Parking</h3>
+        <p>Open parking with beautiful sea view.</p>
+        <p>🚗 80 slots | ⏱ 1 min walk</p>
+        <p class="available">✅ 12 Available</p>
+        <button class="book-btn">Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>SmartPark</h3>
+        <p>Making parking easier, faster, and more efficient with our digital parking management system.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#find">Find Parking</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contact Info</h3>
+        <p>📍 123 Parking St, City</p>
+        <p>📞 +1 234 567 8900</p>
+        <p>📧 info@smartpark.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 SmartPark. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
